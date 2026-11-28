@@ -1,6 +1,6 @@
 # Didik Skills
 
-**AI yang bertanya dulu sebelum menjawab.**
+**Didik AI Anda. Mulai dari belajar bertanya.**
 
 Kebanyakan AI langsung menyodorkan daftar panjang. Skill Didik membuat AI Anda bekerja seperti rekan yang baik: mengenali situasi Anda lebih dulu, memandu satu langkah per giliran, jujur soal batasnya, dan berakhir pada lembar satu halaman yang bisa langsung Anda bawa ke rapat.
 
@@ -14,6 +14,7 @@ Gratis, terbuka, dan bisa dicoba dalam dua menit di Claude, ChatGPT, dan AI lain
    - "Saya perlu menyiapkan pitch tiga menit untuk atasan."
    - "Saya ingin mencoba AI di tim saya, mulai dari mana?"
 3. Perhatikan bedanya: AI tidak langsung memberi daftar, tetapi menanyakan situasi Anda, lalu memandu Anda sampai hasil yang bisa dipakai.
+4. Ingin jawaban lebih pendek? Tulis "mode ringkas" (butuh `didik-core`). Matikan dengan "mode normal".
 
 ## Apa bedanya dengan meminta AI biasa?
 
@@ -22,6 +23,7 @@ AI biasa cenderung langsung menjawab dan menyodorkan daftar panjang. Skill Didik
 - **Bertanya dulu.** AI mengenali situasi Anda sebelum memberi arahan, satu pertanyaan per giliran.
 - **Berhenti di batas.** AI tidak mengarang angka atau patokan industri tanpa sumber, dan tidak memutuskan hal yang berdampak pada nasib orang.
 - **Menghasilkan sesuatu yang dipakai.** Setiap skill berakhir pada lembar satu halaman.
+- **Bisa diringkas.** Mode ringkas (opsional, bawaan mati) memangkas basa-basi tanpa menghilangkan angka, sumber, dan peringatan.
 - **Jujur soal empati.** AI tidak merasakan apa pun. Skill hanya meniru cara bertanya yang sabar dan tidak menghakimi, dan empati tidak berarti setuju.
 
 ## Isi
@@ -81,4 +83,4 @@ Isi repositori ini berlisensi [CC BY 4.0](https://creativecommons.org/licenses/b
 
 Saran dan temuan kesalahan dapat dikirim lewat Issues atau ke didik@didik.co.
 
-Versi: 0.1.0
+Versi: `didik-core` 0.2.0, skill essential 0.1.0
