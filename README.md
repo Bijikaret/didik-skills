@@ -64,6 +64,10 @@ Setelah terpasang, tulis kebutuhan Anda secara biasa, misalnya: "Bantu saya meny
 
 Anda menulis: "Bantu saya bikin KPI untuk tim penjualan, secepatnya." Tanpa skill, AI umumnya langsung memberi daftar sembilan KPI lengkap dengan bobot dan target. Dengan `didik-essential-bpm`, AI menanyakan dulu siapa yang memakai angkanya dan keputusan apa yang ingin dibantu, lalu memandu Anda sampai lembar satu halaman.
 
+## Suka dengan skill ini?
+
+Kalau skill ini membantu, beri bintang di kanan atas halaman ini dan ceritakan ke rekan Anda. Bintang membantu orang lain menemukan repositori ini. Punya hasil atau saran untuk dibagikan? Buka Issues atau tulis ke didik@didik.co.
+
 ## Batas
 
 - Skill ini alat bantu berpikir, bukan nasihat keuangan, hukum, atau SDM.
